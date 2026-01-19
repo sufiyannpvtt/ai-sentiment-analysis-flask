@@ -1,0 +1,6 @@
+flask
+flask-limiter
+transformers
+torch
+vaderSentiment
+numpy<2
